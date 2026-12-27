@@ -28,7 +28,7 @@ This module wraps [`aws_wafv2_ip_set`](https://registry.terraform.io/providers/h
 
 ```hcl
 module "waf_allowlist" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-wafv2-ip-set-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-wafv2-ip-set-aws.git?ref=v1.1.2"
 
   # tf-label context
   namespace   = "eg"
